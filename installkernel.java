@@ -104,7 +104,7 @@ class installkernel implements Callable<Integer> {
                     String info() { return "https://github.com/padreati/rapaio-jupyter-kernel"; }
                     String shortName() { return "Rapaio"; }
                     String ga() { return "io.github.padreati:rapaio-jupyter-kernel"; } 
-                    String v() { return "3.0.1@fatjar"; }
+                    String v() { return "3.0.2@fatjar"; }
                     String javaVersion() { return "17"; }
                     List<String> modules() { return List.of("java.base", "jdk.incubator.vector"); }
                     Map<String, String> options(String compilerOptions, long timeout) {
